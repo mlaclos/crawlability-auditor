@@ -1,0 +1,10 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pdf
+*.docx
+Knowledge Base/
+knowledge_base/
+.venv/
+anonymized/
+*.md.bak
