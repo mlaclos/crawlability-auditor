@@ -4,6 +4,22 @@ Crawlability Auditor is a chat assistant for a global FMCG client's SEO Dashboar
 
 > Built as the practical assignment "Zbuduj asystenta AI z RAG" for the SensAI Prompt Engineering course. The design follows the course's "Maja" assistant: a pure assistant with no tool use or agent loop, grounded answers, and source citations.
 
+## Demo
+
+**Question:** *Our crawl shows 120 URLs in 301 Redirects found in the main menu. What should the dev team do?*
+
+The answer is grounded in the "301 Redirects" guideline: the report name, category and priority come from the document, the fix steps are quoted verbatim, and the source is listed under the answer.
+
+![Answer: diagnosis](screenshots/1-answer-diagnosis.png)
+![Answer: how to fix and source](screenshots/2-answer-fix-and-source.png)
+
+**Guardrails:** an off-topic question is declined, and a prompt-injection attempt is blocked by the pre-filter before it reaches the model.
+
+![Off-topic question](screenshots/3-guardrail-off-topic.png)
+![Prompt injection blocked](screenshots/4-guardrail-prompt-injection.png)
+
+*Internal contact details and the client name are blurred in the screenshots.*
+
 ## Architecture
 
 ```
